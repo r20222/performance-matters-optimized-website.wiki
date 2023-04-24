@@ -23,6 +23,9 @@
 
 ![image](https://user-images.githubusercontent.com/101579892/233608990-c8f7ed44-0ba8-4220-bcd0-0e43a2df750d.png)
 
+**Desktop versie**
+
+![image](https://user-images.githubusercontent.com/101579892/233949683-57909d5a-f5e5-4036-b585-49726c31b8e3.png)
 
 ## _**Ontwerp checkout-pagina - Amber**_
 **Schetsen:**
