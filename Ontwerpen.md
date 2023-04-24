@@ -2,17 +2,12 @@
 
 <img width="738" alt="MicrosoftTeams-image (1)" src="https://user-images.githubusercontent.com/101579892/233571685-5399aa21-3125-43dd-a1f4-2c3bc94e3ce1.png">
 
-## _**Ontwerp categorie-pagina**_
+## _**Ontwerp categorie-pagina - Zenit**_
 **Schetsen:**
-
-<img src="https://user-images.githubusercontent.com/112861033/233926001-dc489212-d1f6-4da6-826a-bbbfa2aa7754.jpeg" width="500" height="600">
-
 
 **Figma ontwerp:**
 
-<img src="https://user-images.githubusercontent.com/112861033/233926737-50d78d39-55e6-4356-9875-cca293572aa7.png" width="300" height="1100">
-
-## _**Ontwerp producten-pagina**_
+## _**Ontwerp producten-pagina - Roelie**_
 
 **Schetsen:**
 
@@ -29,4 +24,11 @@
 ![image](https://user-images.githubusercontent.com/101579892/233608990-c8f7ed44-0ba8-4220-bcd0-0e43a2df750d.png)
 
 
-## _**Ontwerp checkout-pagina**_
+## _**Ontwerp checkout-pagina - Amber**_
+**Schetsen:**
+
+<img src="https://user-images.githubusercontent.com/112861033/233926001-dc489212-d1f6-4da6-826a-bbbfa2aa7754.jpeg" width="500" height="600">
+
+**Figma ontwerp:**
+
+<img src="https://user-images.githubusercontent.com/112861033/233926737-50d78d39-55e6-4356-9875-cca293572aa7.png" width="300" height="1100">
