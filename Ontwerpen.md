@@ -5,7 +5,26 @@
 ## _**Ontwerp categorie-pagina - Zenit**_
 **Schetsen:**
 
+**Mobile Versie**
+
+<img width="311" alt="Schermafbeelding 2023-04-24 om 11 03 13" src="https://user-images.githubusercontent.com/112856019/233950392-2a9f365e-bb77-4a94-81d3-90d1f103940b.png">
+
+
+**Desktop Versie**
+
+_1ste pagina_
+
+<img width="404" alt="Schermafbeelding 2023-04-24 om 11 07 08" src="https://user-images.githubusercontent.com/112856019/233951433-8d5c6d66-9405-4ed5-bcd8-96178fbb242d.png">
+
+
+_2de pagina_
+
+<img width="409" alt="Schermafbeelding 2023-04-24 om 11 05 18" src="https://user-images.githubusercontent.com/112856019/233950930-f933d923-c7c8-4103-a36c-ca9256da9082.png">
+
+
 **Figma ontwerp:**
+
+<img width="316" alt="Schermafbeelding 2023-04-19 om 19 09 54" src="https://user-images.githubusercontent.com/112856019/233949814-bcaa6b25-e9dd-4c46-8de4-3bd90c26d425.png">
 
 ## _**Ontwerp producten-pagina - Roelie**_
 
@@ -23,9 +42,6 @@
 
 ![image](https://user-images.githubusercontent.com/101579892/233608990-c8f7ed44-0ba8-4220-bcd0-0e43a2df750d.png)
 
-**Desktop versie**
-
-![image](https://user-images.githubusercontent.com/101579892/233949683-57909d5a-f5e5-4036-b585-49726c31b8e3.png)
 
 ## _**Ontwerp checkout-pagina - Amber**_
 **Schetsen:**
@@ -35,3 +51,4 @@
 **Figma ontwerp:**
 
 <img src="https://user-images.githubusercontent.com/112861033/233926737-50d78d39-55e6-4356-9875-cca293572aa7.png" width="300" height="1100">
+
