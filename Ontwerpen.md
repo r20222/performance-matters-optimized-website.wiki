@@ -3,6 +3,14 @@
 <img width="738" alt="MicrosoftTeams-image (1)" src="https://user-images.githubusercontent.com/101579892/233571685-5399aa21-3125-43dd-a1f4-2c3bc94e3ce1.png">
 
 ## _**Ontwerp categorie-pagina**_
+**Schetsen:**
+
+<img src="https://user-images.githubusercontent.com/112861033/233926001-dc489212-d1f6-4da6-826a-bbbfa2aa7754.jpeg" width="500" height="600">
+
+
+**Figma ontwerp:**
+
+<img src="https://user-images.githubusercontent.com/112861033/233926737-50d78d39-55e6-4356-9875-cca293572aa7.png" width="300" height="1100">
 
 ## _**Ontwerp producten-pagina**_
 
