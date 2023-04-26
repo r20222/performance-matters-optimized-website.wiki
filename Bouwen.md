@@ -7,7 +7,7 @@ Ik ben tijdens het bouwen als eerst begonnen met de core functionality. Dit houd
  <img src="https://user-images.githubusercontent.com/112861033/234292381-286d437e-032f-4255-884b-24ae40c5f0aa.png" widht="200" height="600">
 
 
-## _Checkout-pagina - Roelie_
+## _Product-pagina - Roelie_
 
 Toen ik met bouwen ging beginnen moest ik eerst even juiste routes aanmaken in de index.js. Ook kwam ik door onze sitemap goed te bestuderen dat we nog een pagina vergeten waren. Die heb ik de pinda-ei.ejs pagina genoemd. Bekijk hieronder de routes die ik heb aangemaakt in index.js:
 
