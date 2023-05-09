@@ -1,5 +1,3 @@
-# Integreren
-
 De repository is via cyclic.sh geïntegreerd. Bekijk hier de website: [Website van team anti-allergeen](https://kind-lime-walrus-robe.cyclic.app/)
 
 ## Pull requests
