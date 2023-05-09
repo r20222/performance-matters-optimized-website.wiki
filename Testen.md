@@ -21,8 +21,25 @@ Om de performance van de website te verbeteren zouden we de `FCP (First Contentf
 ![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/4cc1eb70-32e1-49df-8ccb-1fd6fa5fa830)
 
 
-## Test andere apparaten en browsers
-We hebben als team de website meerdere keren getest op andere apparaten. We hebben 
+## LightHouse test
+We hebben ook een LightHouse test gedaan waaruit een middelmatig resultaat uitkwam. Zie hieronder:
+
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/bd34633d-dd36-4170-9156-846341410199)
+
+### LightHouse bevindingen en verbeterpunten
+
+1. Dit is eigenlijk het grootste probleem van Vini Mini. De kleuren zijn niet toegankelijk en zouden eigenlijk aangepast moeten worden. Dit gaat lastig aangezien het de huisstijl is van Vini Mini.
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/145de5b5-3c3d-4080-a988-f0f8bec6d329)
+
+2. Dit probleem los je op door bijvoorbeeld `aria-label="Lees meer over de product informatie"` toe te voegen aan anchor elements. 
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/f291e1ae-a8ac-4e52-88cb-b6dbd63530bb)
+
+3. Dit probleem los je op om ervoor te zorgen dat alle `ul` elementen alleen maar `li`, `script` & `template` bevatten. Niets anders.
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/32863641-e9b5-4f90-aa3c-339348e98d10)
+
+4. De headers staan niet een in semantische volgorde. Deze oplossing spreekt eigenlijk ook voor zich. Zorg dat de headings van hoog naar laag gaan in een logische, semantische volgorde.
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/a412ba8c-569a-47ee-a152-27eec64d544a)
+
 
 ## Errors en andere problemen
 
