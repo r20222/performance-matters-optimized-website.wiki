@@ -3,6 +3,27 @@
 Nadat we op 26-04 onze repository voor het eerst online hadden gezet met een live link hebben we even getest of het werkte zoals we willen. 
 Het werkte, maar we kwamen wel al een verbeterpunt tegen waar we rekening mee moeten gaan houden. Hier heb ik een issue over geschreven: [Issues](https://github.com/r20222/performance-matters-optimized-website/issues)
 
+## PageSpeed test
+Op 08-05-2023 hadden we de eerste PageSpeed test gedaan toen we al onze code bij elkaar hadden gezet. Ik heb hier helaas geen screenshot van gemaakt, maar daar kwam een best middelmatige test uit. Dit komt omdat Zenit een probleem heeft dat alle code op andere devices (de laptops van Roelie en mij, maar ook de telefoon) erg ingezoomd eruit komt te zien. Hierdoor kregen we een middelmatig resultaat. Nadat we alle merge conflicts opgelost hadden en de ingezoomde navigatie en footer hadden verkleint, heb ik opnieuw een test gedaan en kwamen we uit op dit resultaat:
+
+<img src="https://user-images.githubusercontent.com/112861033/236823604-c770246f-be01-4704-bccb-9eaecf5f0748.png">
+
+### PageSpeed bevindingen en verbeterpunten
+Om de performance van de website te verbeteren zouden we de `FCP (First Contentful Paint)` moeten verbeteren en de `LCP (Largest Contentful Paint`. Hieronder laat ik de problemen zien en hoe we het zouden kunnen oplossen:
+
+1. We zouden het onderstaande probleem kunnen oplossen door een test te gaan doen door de `Coverage Tab` te gaan gebruiken. Hierin krijgen we dan te zien hoeveel code er wel en niet gebruikt wordt en kunnen we ongebruikte code verwijderen om de performance te verbeteren.
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/fc1e6f13-3467-49f3-b316-66a76b877f13)
+
+2. De eenvoudigste manier om te voorkomen dat er onzichtbare tekst wordt weergegeven terwijl aangepaste lettertypen worden geladen, is door tijdelijk een systeemlettertype weer te geven. Door `font-display: swap` in de `@font-face-style` op te nemen, kunt je FOIT in de meeste moderne browsers vermijden.
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/42613ef2-355e-4bf4-9759-493ae1576667)
+
+3. Dit probleem spreekt eigenlijk voor zich. Dit probleem lossen we op door een vaste `height` en `width` te geven aan afbeeldingen.
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/4cc1eb70-32e1-49df-8ccb-1fd6fa5fa830)
+
+
+## Test andere apparaten en browsers
+We hebben als team de website meerdere keren getest op andere apparaten. We hebben 
+
 ## Errors en andere problemen
 
 Nadat we op 8-5-2023 enkele pull requests hadden gedaan kwamen we tijdens het testen van onder andere onze live link enkele errors tegen. 
@@ -15,7 +36,3 @@ We hadden na een pull request te hebben voltooid een error gekregen op onze live
 
 Toen we onze CSS-bestanden gingen samenvoegen hadden we ook een probleem gekregen. We hadden de merge conflicts goed gekeurd na een controle. Maar hier hadden we enkele ==== tekens over het hoofd gezien die we hadden moeten weghalen. Hierdoor was in 1 keer al onze styling weg. Dit was even schrikken, maar gelukkig kwam onze docent ons helpen waarna we doorhadden dat het door de ==== tekens kwam. Na het weghalen van deze tekens werkte het weer goed en was onze styling te zien.
 
-## PageSpeed test
-Op 08-05-2023 hadden we de eerste PageSpeed test gedaan toen we al onze code bij elkaar hadden gezet. Ik heb hier helaas geen screenshot van gemaakt, maar daar kwam een best middelmatige test uit. Dit komt omdat Zenit een probleem heeft dat alle code op andere devices (de laptops van Roelie en mij, maar ook de telefoon) erg ingezoomd eruit komt te zien. Hierdoor kregen we een middelmatig resultaat. Nadat we alle merge conflicts opgelost hadden en de ingezoomde navigatie en footer hadden verkleint, heb ik opnieuw een test gedaan en kwamen we uit op dit resultaat:
-
-<img src="https://user-images.githubusercontent.com/112861033/236823604-c770246f-be01-4704-bccb-9eaecf5f0748.png">
