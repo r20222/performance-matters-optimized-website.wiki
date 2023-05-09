@@ -1,5 +1,3 @@
-# Bouwen
-
 ## _Checkout-pagina - Amber_
 ### Progressive Enhancement
 Ik ben tijdens het bouwen als eerst begonnen met de core functionality. Dit houdt in dat ik de bouwfase ben begonnen door eerst alle content erin te zetten. Nadat ik alle content erin heb gezet, ga ik door met het opmaken van de website. Ik zal dan beginnen met de `header` en dan vanzelf door gaan naar de verschillende `sections`. 
