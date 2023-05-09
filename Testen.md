@@ -53,6 +53,15 @@ We hebben ook een test gedaan op de bruikbaarheid van de website. Ook hier kwam 
 2. Fouten die in de console zijn geregistreerd, duiden op onopgeloste problemen. Ze kunnen afkomstig zijn van mislukte netwerkverzoeken en andere problemen met de browser. Dit is dus op te lossen door simpelweg te onopgeloste problemen op te lossen.
 ![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/f34cd1a9-c512-4773-a2ff-5830e3e5623a)
 
+## Test op andere apparaten
+We hebben de website ook getest op andere apparaten nadat we al onze code hadden gepushed op GitHub. We kwamen op enkele opmerkelijke dingen uit. Hier heb ik helaas geen screenshots van gemaakt, maar ik weet nog wel wat de problemen zijn.
+
+### Test op andere apparaten, problemen en bevindingen
+ 1. Op Zenit haar laptop had de navigatie en footer een normale grootte, op de laptop van Roelie en me niet.
+De navigatie en footer was bij Roelie en me (Amber) zo erg ingezoomd, dat zelfs de performance eronder aan het lijden was. Terwijl er bij Zenit niks aan de hand was. Roelie heeft het op kunnen lossen door de `font-size` aan te passen.
+
+2. Bij Roelie haar producten pagina waren de titels op de juiste plek, maar bij Amber niet
+Bij mij (Amber) was de titel van het product 'Mijn eerste ei in 3 stappen' verlaagd, waardoor het tegen de border van de tekst aan kwam te staan. Dit was bij Roelie en Zenit niet het geval.
 
 ## Errors en andere problemen
 
