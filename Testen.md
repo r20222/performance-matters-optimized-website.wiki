@@ -40,6 +40,19 @@ We hebben ook een LightHouse test gedaan waaruit een middelmatig resultaat uitkw
 4. De headers staan niet een in semantische volgorde. Deze oplossing spreekt eigenlijk ook voor zich. Zorg dat de headings van hoog naar laag gaan in een logische, semantische volgorde.
 ![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/a412ba8c-569a-47ee-a152-27eec64d544a)
 
+## Bruikbaarheid
+We hebben ook een test gedaan op de bruikbaarheid van de website. Ook hier kwam een middelmatige score uit. Zie hieronder: 
+
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/a19c3fcc-7fc9-4086-bcea-78fe139499fa)
+
+### Bruikbaarheid bevindingen en verbeterpunten
+
+ 1. Hoe je dit kan oplossen is door de natuurlijke afmetingen van afbeeldingen in verhouding te laten staan ​​tot de weergavegrootte en de pixelverhouding om de beeldhelderheid te maximaliseren.
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/0df653de-7566-452e-af02-48d867741e63)
+
+2. Fouten die in de console zijn geregistreerd, duiden op onopgeloste problemen. Ze kunnen afkomstig zijn van mislukte netwerkverzoeken en andere problemen met de browser. Dit is dus op te lossen door simpelweg te onopgeloste problemen op te lossen.
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/f34cd1a9-c512-4773-a2ff-5830e3e5623a)
+
 
 ## Errors en andere problemen
 
