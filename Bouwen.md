@@ -91,6 +91,26 @@ server.get("/checkout", async (request, response) => {
             </table>
 ```
 
+### Performance
+Omdat ik ook gebruik maak van afbeeldingen in de check-out pagina, leek het me verstandig om ervoor te zorgen dat de afbeeldingen responsief zijn, maar er ook verschillende formaten worden gebruikt gebaseerd op de grootte van het scherm. In dit de code wordt aangegeven dat de afbeelding 100% van de viewport breedte inneemt als het schermformaat kleiner is dan 600 pixels, 50% van de viewport breedte bij een schermformaat tussen 600 en 1200 pixels, en 33% van de viewport breedte bij een schermformaat groter dan 1200 pixels.
+
+Met behulp van het `<picture>` element, `srcset` en `sizes` attributen kun je ervoor zorgen dat de browser de geschiktste afbeelding selecteert op basis van het beschikbare schermformaat en de grootte. Hierdoor wordt een optimale weergave en prestatie van de afbeeldingen bereikt op verschillende apparaten en schermformaten.
+
+```html
+<picture>
+  <source srcset="<%= data.product.plaatjes[0].smallAsWebP %>" type="image/webp" />
+  <source srcset="<%= data.product.plaatjes[0].small %>" type="image/jpeg" />
+  <img
+   src="<%= data.product.plaatjes[0].small %>"
+   class="product-img"
+   alt="Product titel afbeelding"
+   sizes="(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 33vw"
+   width="80em"
+   height="60em"
+  />
+</picture>
+```
+
 ## _Product-pagina - Roelie_
 
 Toen ik met bouwen ging beginnen moest ik eerst even juiste routes aanmaken in de index.js. Ook kwam ik door onze sitemap goed te bestuderen dat we nog een pagina vergeten waren. Die heb ik de pinda-ei.ejs pagina genoemd. Bekijk hieronder de routes die ik heb aangemaakt in index.js:
