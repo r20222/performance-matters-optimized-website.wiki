@@ -46,9 +46,13 @@ _2de pagina_
 ## _**Ontwerp checkout-pagina - Amber**_
 **Schetsen:**
 
+Het was aan mij de taak om een check-out pagina te maken. We hadden als team besproken dat het een hele leuke toevoeging zou zijn aan de website. We hebben geloot en toen kreeg ik de checkout. Ik was hier best enthousiast over en ben meteen begonnen met het schetsen van een ontwerp. Ik heb een mobile-first ontwerp gemaakt en heb hier meteen ook een breakdown schets van gemaakt. Ik heb online naar winkel websites gekeken hoe de checkout pagina bij hun eruit ziet en kwam dus uit op de onderstaande schets:
+
 <img src="https://user-images.githubusercontent.com/112861033/233926001-dc489212-d1f6-4da6-826a-bbbfa2aa7754.jpeg" width="500" height="600">
 
 **Figma ontwerp:**
+
+Nadat ik klaar was met mijn schets, bedacht ik me dat het me het beeste leek om ook meteen een Figma ontwerp te maken. Niet alleen om te oefenen met Figma zelf maar ook om te kijken hoe ik met de kleuren kan spelen van Vini Mini. Ik vond het moeilijk om de vorige sprint gebruik te maken van de kleuren van Vini Mini en raakte steeds in de knoop met hoe ik de drie kleuren kon combineren. Daarom heb ik een Figma ontwerp gemaakt zodat ik ook daarmee kon experimenteren. 
 
 <img src="https://user-images.githubusercontent.com/112861033/233926737-50d78d39-55e6-4356-9875-cca293572aa7.png" width="300" height="1100">
 
