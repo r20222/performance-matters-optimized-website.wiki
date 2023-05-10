@@ -9,11 +9,12 @@ Op 08-05-2023 hadden we de eerste PageSpeed test gedaan toen we al onze code bij
 ## PageSpeed test 2
 Op 10-05-2023 hadden we conflicten opgelost en opnieuw de test gedaan en dit was de resultaat.
 
-##Mobile
+## Mobile
 
 <img width="780" alt="Schermafbeelding 2023-05-10 om 13 23 55" src="https://github.com/r20222/performance-matters-optimized-website/assets/112856019/5d50945f-6573-427a-a530-1ed32406c98a">
 
-##Desktop
+## Desktop
+
 <img width="760" alt="Schermafbeelding 2023-05-10 om 20 19 19" src="https://github.com/r20222/performance-matters-optimized-website/assets/112856019/7754ec48-529d-442a-a643-b37599fba5fb">
 
 
