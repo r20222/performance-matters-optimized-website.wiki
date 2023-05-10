@@ -1,10 +1,21 @@
 Nadat we op 26-04 onze repository voor het eerst online hadden gezet met een live link hebben we even getest of het werkte zoals we willen. 
 Het werkte, maar we kwamen wel al een verbeterpunt tegen waar we rekening mee moeten gaan houden. Hier heb ik een issue over geschreven: [Issues](https://github.com/r20222/performance-matters-optimized-website/issues)
 
-## PageSpeed test
+## PageSpeed test 1
 Op 08-05-2023 hadden we de eerste PageSpeed test gedaan toen we al onze code bij elkaar hadden gezet. Ik heb hier helaas geen screenshot van gemaakt, maar daar kwam een best middelmatige test uit. Dit komt omdat Zenit een probleem heeft dat alle code op andere devices (de laptops van Roelie en mij, maar ook de telefoon) erg ingezoomd eruit komt te zien. Hierdoor kregen we een middelmatig resultaat. Nadat we alle merge conflicts opgelost hadden en de ingezoomde navigatie en footer hadden verkleint, heb ik opnieuw een test gedaan en kwamen we uit op dit resultaat:
 
 <img src="https://user-images.githubusercontent.com/112861033/236823604-c770246f-be01-4704-bccb-9eaecf5f0748.png">
+
+## PageSpeed test 2
+Op 10-05-2023 hadden we conflicten opgelost en opnieuw de test gedaan en dit was de resultaat.
+
+##Mobile
+
+<img width="780" alt="Schermafbeelding 2023-05-10 om 13 23 55" src="https://github.com/r20222/performance-matters-optimized-website/assets/112856019/5d50945f-6573-427a-a530-1ed32406c98a">
+
+##Desktop
+<img width="760" alt="Schermafbeelding 2023-05-10 om 20 19 19" src="https://github.com/r20222/performance-matters-optimized-website/assets/112856019/7754ec48-529d-442a-a643-b37599fba5fb">
+
 
 ### PageSpeed bevindingen en verbeterpunten
 Om de performance van de website te verbeteren zouden we de `FCP (First Contentful Paint)` moeten verbeteren en de `LCP (Largest Contentful Paint`. Hieronder laat ik de problemen zien en hoe we het zouden kunnen oplossen:
