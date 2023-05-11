@@ -85,3 +85,32 @@ We hadden na een pull request te hebben voltooid een error gekregen op onze live
 
 Toen we onze CSS-bestanden gingen samenvoegen hadden we ook een probleem gekregen. We hadden de merge conflicts goed gekeurd na een controle. Maar hier hadden we enkele ==== tekens over het hoofd gezien die we hadden moeten weghalen. Hierdoor was in 1 keer al onze styling weg. Dit was even schrikken, maar gelukkig kwam onze docent ons helpen waarna we doorhadden dat het door de ==== tekens kwam. Na het weghalen van deze tekens werkte het weer goed en was onze styling te zien.
 
+### Error smallAsWebp
+
+![image](https://github.com/r20222/performance-matters-optimized-website/assets/101579892/1869f7a7-6489-40fd-b09a-452c8652797c)
+
+We hadden bij de checkoutpagina een error bij het laden van ei producten omdat die bij de plaatjes geen smallAsWebp plaatje had. Daarom heb ik een if statement toegevoegd om dit eerst te controleren, en als er geen is dan word het placeholder plaatje toegevoegd. bekijk de onderstaande code:
+
+```EJS
+<% if(data.product.plaatjes.length !== 0 && data.product.plaatjes[0].smallAsWebP) { %> 
+                            <picture>
+                                <source srcset="<%= data.product.plaatjes[0].smallAsWebP %>" type="image/webp" />
+                                <source srcset="<%= data.product.plaatjes[0].small %>" type="image/jpeg" />
+                                <img
+                                    src="<%= data.product.plaatjes[0].small %>"
+                                    class="product-img"
+                                    alt="Product titel afbeelding"
+                                    sizes="(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                                    width="80em"
+                                    height="60em"
+                                />
+                            </picture>
+                            <% } else { %>
+                            <picture>
+                                <source media="(min-width: 1024px)" class="webp"  srcset="/img/placeholder.png?w=1024">
+                                <source media="(min-width: 768px)" class="webp"  srcset="/img/placeholder.png?w=768">
+                                <img class="placeholder-img" src="/img/placeholder.png?w=480" alt="<%= data.product.titel %>" loading="lazy">
+                            </picture>
+                            <% } %> 
+```
+
