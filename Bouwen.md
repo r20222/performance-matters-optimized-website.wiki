@@ -156,3 +156,85 @@ Tijdens het inladen van data uit de API naar de productpagina had ik even een pr
     <% }) %>
 <% }; %>
 ```
+## _Index&ProductPagina Zenit_
+Ik had de header.ejs, footer,ejs index,ejs en producten,ejs.
+Ik ben begonnen met de header en footer ik heb mij gehouden aan de livingstyle guide de footer hadden we als team besproken bij ontwerpen dat we hem anders zouden doen dan Vini Mini website.
+Mijn uitdaging voor deze sprint was Mobile First te coderen en eerlijk ik had er wel wat moeite mee maar het was voor mij gewoon even wennen maar uiteindelijk is het beste om Mobile First te beginnen.
+Als eerste heb ik de head en footer Mobile First gemaakt en daarna pas de index en de producten.
+
+**Header responsive** 
+
+```css
+ @media screen and (max-width: 767px) {
+    .nav-menu {
+        position: fixed;
+        background-color: var(--wit);
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100%;
+        box-shadow: -1px 0 4px rgba(14, 55, 63, 0.15);
+        padding: 3rem;
+        transition: .4s;
+        z-index: 5;
+    }
+```
+
+**Footer responsive**
+```css
+  @media screen and (min-width: 1024px) {
+ /* FOOTER zenit */
+ footer {
+    width: 100vw;
+    margin-top: 2em;
+  }
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    margin-bottom: 2em;
+  }
+
+  .footer-title {
+    font-size: 1.5em;
+  }
+
+  .footer-link {
+    font-size: 1.1em;
+    line-height: 2.5em;
+  }
+```
+
+De homepagina is de categorie pagina je hebt de keuze uit ei of pinda.
+Op de body heb ik ook een spinner loader toegevoegd.
+
+
+```ejs
+<div id="preloader"></div>
+
+```
+
+Op elke img heb ik Lazy loading toegevoegd samen met de Width en height van de img zodat je layout schifting voorkomt.
+
+
+```ejs
+           <img
+                 src="<%= product.plaatjes[0].url %>"
+                 alt="Placeholder pinda-ei"
+                 class="plaat"
+                 data-src="lazy.jpg"
+                 data-srcset="lazy_400.jpg 400w, 
+                 lazy_800.jpg 800w"
+                 data-sizes="100w"
+                  width="<%= product.plaatjes[0].width %>"
+                  height="<%= product.plaatjes[0].height %>"
+           />
+```
+
+Elke product heeft zijn eigen categorie + ID. Doordat Roelie de juiste routes heeft aangemaakt, komt het product wat de gebruiker heeft aangeklikt in de product beschrijving pagina terecht. 
+
+
+```ejs
+   <a href="/product-pagina?id=<%= product.id %>"><%= product.titel %></a>
+```
