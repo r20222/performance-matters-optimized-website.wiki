@@ -114,3 +114,11 @@ We hadden bij de checkoutpagina een error bij het laden van ei producten omdat d
                             <% } %> 
 ```
 
+### Testen op devices
+
+We hebben de website nog getest op verschillende devices kijken of daar nog enige problemen waren.
+
+![tempImageBAx1sb](https://github.co
+![tempImagedcV1jQ](https://github.com/r20222/performance-matters-optimized-website/assets/112856019/2031006a-4723-45f0-ac8a-07a8c3d00f92)
+![IMG_4746](https://github.com/r20222/performance-matters-optimized-website/assets/112856019/d210e39e-ace5-46cf-b586-68c4248f100b)
+m/r20222/performance-matters-optimized-website/assets/112856019/9da4f2bc-6dbf-4e9b-bfd6-ea2a0e89723d)
