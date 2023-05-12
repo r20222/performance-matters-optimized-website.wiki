@@ -6,18 +6,6 @@ Op 08-05-2023 hadden we de eerste PageSpeed test gedaan toen we al onze code bij
 
 <img src="https://user-images.githubusercontent.com/112861033/236823604-c770246f-be01-4704-bccb-9eaecf5f0748.png">
 
-## PageSpeed test 2
-Op 10-05-2023 hadden we conflicten opgelost en opnieuw de test gedaan en dit was de resultaat.
-
-**Mobile**
-
-<img width="780" alt="Schermafbeelding 2023-05-10 om 13 23 55" src="https://github.com/r20222/performance-matters-optimized-website/assets/112856019/5d50945f-6573-427a-a530-1ed32406c98a">
-
-**Desktop**
-
-<img width="760" alt="Schermafbeelding 2023-05-10 om 20 19 19" src="https://github.com/r20222/performance-matters-optimized-website/assets/112856019/7754ec48-529d-442a-a643-b37599fba5fb">
-
-
 ### PageSpeed bevindingen en verbeterpunten
 Om de performance van de website te verbeteren zouden we de `FCP (First Contentful Paint)` moeten verbeteren en de `LCP (Largest Contentful Paint`. Hieronder laat ik de problemen zien en hoe we het zouden kunnen oplossen:
 
@@ -35,6 +23,23 @@ Om de performance van de website te verbeteren zouden we de `FCP (First Contentf
 We hebben ook een LightHouse test gedaan waaruit een middelmatig resultaat uitkwam. Zie hieronder:
 
 ![image](https://github.com/r20222/performance-matters-optimized-website/assets/112861033/bd34633d-dd36-4170-9156-846341410199)
+
+
+## PageSpeed test 2
+
+Op 10-05-2023 hadden we conflicten opgelost en opnieuw de test gedaan en dit was de resultaat.
+De homepagina scoorde 80% vanwege de loader. De loader die we gebruiken is een gift en is een te grote bestand.
+
+**Oplossing**:
+_Door grote GIF's naar video's te converteren, kunt u veel besparen op de bandbreedte van gebruikers._
+
+**Mobile**
+
+<img width="780" alt="Schermafbeelding 2023-05-10 om 13 23 55" src="https://github.com/r20222/performance-matters-optimized-website/assets/112856019/5d50945f-6573-427a-a530-1ed32406c98a">
+
+**Desktop**
+
+<img width="760" alt="Schermafbeelding 2023-05-10 om 20 19 19" src="https://github.com/r20222/performance-matters-optimized-website/assets/112856019/7754ec48-529d-442a-a643-b37599fba5fb">
 
 ### LightHouse bevindingen en verbeterpunten
 
