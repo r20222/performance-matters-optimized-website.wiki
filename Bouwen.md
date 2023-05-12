@@ -109,6 +109,16 @@ Met behulp van het `<picture>` element, `srcset` en `sizes` attributen kun je er
 </picture>
 ```
 
+### Toegankelijkheid
+Voor de toegankelijkheid heb ik met meerdere dingen rekening gehouden. Ik heb bij anchor elementen een aria-label toegevoegd zodat mensen weten dat het een link is en erop kunnen klikken. Ik heb ook gebruik gemaakt van semantische html. Er staat maar 1 `<h1>` op de webpagina. De rest zijn `<h2>`. Ook heb ik op de webpagina gebruik gemaakt van icoontjes.
+
+```html
+<div class="buttons">
+  <a href="#" class="check-out-order" aria-label="Klik hier om de bestelling af te rekenen">Bestelling afrekenen</a>
+  <a href="#" class="continue-shop" aria-label="Klik hier om verder te winkelen">Verder winkelen</a>
+</div>
+```
+
 ## _Product-pagina - Roelie_
 
 Toen ik met bouwen ging beginnen moest ik eerst even juiste routes aanmaken in de index.js. Ook kwam ik door onze sitemap goed te bestuderen dat we nog een pagina vergeten waren. Die heb ik de pinda-ei.ejs pagina genoemd. Bekijk hieronder de routes die ik heb aangemaakt in index.js:
