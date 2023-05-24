@@ -24,4 +24,4 @@ We hebben er uiteindelijk voor gekozen om een mix te doen van de user-stories #2
 
 ## Project Board
 
-Als team hebben we ook een project board aangemaakt. Hierin hebben we eigenlijk alle taken per week in gezet. Als iemand een taak had gekozen, dan werd die taak aan die persoon toegewezen. We hadden ook datums aan de taken gegeven zodat iedereen weet wanneer de deadline is. Het Project Board kan je hier vinden: [Project Board - Team Anti-allergeen](https://github.com/users/r20222/projects/1/views/1)
+Als team hebben we ook een project board aangemaakt. Hierin hebben we eigenlijk alle taken per week in gezet. Als iemand een taak had gekozen, dan werd die taak aan die persoon toegewezen. We hadden ook datums aan de taken gegeven zodat iedereen weet wanneer de deadline is. Het Project Board kan je hier vinden: [Project Board](https://github.com/users/zenitba/projects/2/views/1)
