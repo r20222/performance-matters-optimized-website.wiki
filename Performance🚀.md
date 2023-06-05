@@ -17,7 +17,7 @@ Het `alt-attribuut` wordt gebruikt om een tekstuele beschrijving van de afbeeldi
 
 Het belangrijkste is het loading-attribuut dat wordt ingesteld op `"lazy"`. Hiermee geef je aan dat de browser de afbeelding pas moet laden wanneer deze binnen het zichtbare gedeelte van de pagina valt of er dichtbij is, wat lazy loading mogelijk maakt. De browser zal het laden van de afbeelding uitstellen totdat het nodig is, wat de paginalaadtijd kan verbeteren en bandbreedte kan besparen.
 
-
+### Responsive image
 ```ejs   <picture>
                                         <source
                                           type="image/webp"
