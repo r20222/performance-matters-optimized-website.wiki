@@ -168,7 +168,8 @@ Tijdens het inladen van data uit de API naar de productpagina had ik even een pr
 ```
 ## _Index&ProductPagina Zenit_
 Ik had de header.ejs, footer,ejs index,ejs en producten,ejs.
-Ik ben begonnen met de header en footer ik heb mij gehouden aan de livingstyle guide de footer hadden we als team besproken bij ontwerpen dat we hem anders zouden doen dan Vini Mini website.
+Ik ben tijdens het bouwen als eerst begonnen met de core functionality. Dit houdt in dat ik de bouwfase ben begonnen door eerst alle content erin te zetten. Nadat ik alle content erin heb gezet, ga ik door met het opmaken van de website. 
+
 Mijn uitdaging voor deze sprint was Mobile First te coderen en eerlijk ik had er wel wat moeite mee maar het was voor mij gewoon even wennen maar uiteindelijk is het beste om Mobile First te beginnen.
 Als eerste heb ik de head en footer Mobile First gemaakt en daarna pas de index en de producten.
 
