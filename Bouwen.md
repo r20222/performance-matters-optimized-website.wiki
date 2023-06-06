@@ -147,7 +147,7 @@ Toen ik met bouwen ging beginnen moest ik eerst even juiste routes aanmaken in d
     })
   })
 ```
-
+### Dynamische Data
 Ik heb in elke pagina eventjes linkjes toegevoegd om makkelijk naar de product-pagina.ejs te kunnen gaan. Dit heb ik gelijk met dynamisch de data te laden gedaan. Doordat ik de volgende code in de pinda-ei.ejs pagina heb gezet ligt het eraan op welke link je druk welke informatie er geladen gaat worden in de product-pagina.ejs:
 
 ```EJS
